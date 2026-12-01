@@ -71,7 +71,7 @@ for (int i = 0; i < 1000; i++)
 }
 Console.WriteLine($"done, {failures} failures"); */
 
-double average = 0.0;
+/*double average = 0.0;
 double min = double.MaxValue;
 double max  = double.MinValue;
 int reps = 10;
@@ -91,4 +91,6 @@ for (int i = 0; i < reps; i++)
 average /= reps;
 Console.WriteLine($"average: {average} ms");
 Console.WriteLine($"min: {min} ms");
-Console.WriteLine($"max: {max} ms");
+Console.WriteLine($"max: {max} ms");*/
+
+Console.WriteLine(Rsa.GenerateKeyPair(512));
